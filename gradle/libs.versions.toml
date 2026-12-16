@@ -4,7 +4,7 @@ kotlin = "2.4.0"
 junit = "6.1.1"
 spotless = "8.8.0"
 intellijPlugin = "2.13.1"
-intellij = "2026.1"
+intellij = "2026.3"
 ktfmt = "0.62"
 
 [libraries]
