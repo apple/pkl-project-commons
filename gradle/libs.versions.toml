@@ -1,6 +1,6 @@
 [versions]
 pkl = "0.32.0"
-kotlin = "2.4.20"
+kotlin = "2.5.0"
 junit = "6.1.3"
 spotless = "8.10.2"
 intellijPlugin = "2.13.1"
