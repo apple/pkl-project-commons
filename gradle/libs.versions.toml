@@ -2,7 +2,7 @@
 pkl = "0.32.0"
 kotlin = "2.4.20"
 junit = "6.1.3"
-spotless = "8.10.2"
+spotless = "8.12.0"
 intellijPlugin = "2.13.1"
 intellij = "2026.3"
 ktfmt = "0.62"
